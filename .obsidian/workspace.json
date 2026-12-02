@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "cff98629da2a9ca7",
+        "id": "095416222af13a76",
         "type": "tabs",
         "children": [
           {
-            "id": "711ba99d982ae9bf",
+            "id": "943bbb67cc726970",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/back_talk/index.md",
-                "mode": "source",
+                "file": "content/posts/tube-screamer-analysis/index.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
@@ -188,22 +188,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "711ba99d982ae9bf",
+  "active": "943bbb67cc726970",
   "lastOpenFiles": [
-    "content/posts/back_talk/professional 24V MK2 (1).jpeg",
+    "public/posts/tube-screamer-analysis/tube-screamers-secret 3.pdf",
+    "content/posts/tube-screamer-analysis/tube-screamers-secret 3.pdf",
+    "public/posts/tube-screamer-analysis/tube-screamers-secret 2.pdf",
+    "content/posts/tube-screamer-analysis/tube-screamers-secret 2.pdf",
+    "public/posts/tube-screamer-analysis/tube-screamers-secret 1.pdf",
+    "content/posts/tube-screamer-analysis/tube-screamers-secret 1.pdf",
+    "public/posts/tube-screamer-analysis/tube-screamers-secret.pdf",
+    "content/posts/tube-screamer-analysis/tube-screamers-secret.pdf",
+    "2026-12-01.md",
+    "content/posts/tube-screamer-analysis/index.md",
+    "public/categories/audio-electronics/page/1/index.html",
+    "public/categories/audio-electronics/page/1",
+    "public/categories/audio-electronics/page",
+    "public/posts/tube-screamer-analysis/images/g-potentiometer_hu_d1fe60e676515905.png",
+    "resources/_gen/images/posts/tube-screamer-analysis/images/g-potentiometer_hu_d1fe60e676515905.png",
+    "public/posts/tube-screamer-analysis/images/tube-screamer-tone-range_hu_2931aa3847c3b0d5.png",
+    "resources/_gen/images/posts/tube-screamer-analysis/images/tube-screamer-tone-range_hu_2931aa3847c3b0d5.png",
+    "public/posts/tube-screamer-analysis/images/tube-screamer-tone-graph_hu_6dd54171e86ef949.png",
+    "resources/_gen/images/posts/tube-screamer-analysis/images/tube-screamer-tone-graph_hu_6dd54171e86ef949.png",
+    "public/posts/tube-screamer-analysis/images/tube-screamer-diodes_hu_8fc5c9edac6f07df.png",
+    "resources/_gen/images/posts/tube-screamer-analysis/images/tube-screamer-diodes_hu_8fc5c9edac6f07df.png",
+    "content/posts/tube-screamer-analysis/images/tube-screamer-tone-volume.png",
+    "content/posts/tube-screamer-analysis/images/tube-screamer-true-bypass-schematic.png",
+    "content/posts/index.md",
+    "file:C:/Users/Dell/hugo-migrate/tube-screamer-analysis/index.md",
     "content/posts/back_talk/index.md",
-    "public/posts/back_talk/professional 24V MK2 (1).jpeg",
-    "public/posts/back_talk/index.md/index.html",
     "public/posts/back_talk/index.md",
-    "public/posts/back_talk/index.html",
-    "Untitled.md",
-    "public/posts/index.xml",
-    "public/posts/page/1/index.html",
-    "public/posts/back_talk/untitled/index.html",
-    "public/posts/page/1",
-    "public/posts/back_talk/untitled",
-    "public/posts/page",
-    "public/posts/index.html",
-    "public/posts/back_talk"
+    "Untitled.md"
   ]
 }
