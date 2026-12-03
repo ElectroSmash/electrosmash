@@ -1,0 +1,27 @@
+/* JR: Only widen text on desktop screens (1024px and wider) */
+@media (min-width: 1024px) {
+  .prose,
+  .max-w-prose {
+    max-width: 85ch;
+  }
+}
+
+/* JR: make all images centered*/
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Reduce vertical spacing between list items and nested lists */
+.prose ul > li,
+.prose ol > li {
+  margin-top: 0.1rem;
+  margin-bottom: 0.1rem;
+}
+
+.prose li > ul,
+.prose li > ol {
+  margin-top: 0.1rem;
+  margin-bottom: 0.1rem;
+}
