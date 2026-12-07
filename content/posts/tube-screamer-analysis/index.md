@@ -115,8 +115,12 @@ The rest of the components surrounding the toggle circuit will make it work with
 #### **1.1.3 True Bypass Alternative.** {#true}
 
 Most of the clones and expensive boutique pedals use true bypass switches, they give the cleanest possible path for the bypassed signal. 
-The solution is mechanically arranged using a _Triple Pole Double Throw_ 3PDT switch to bypass the signal and light a power-on LED at the same time. The switch toggles the guitar signal to flow either into the effect circuitry or straight from the input jack to the output jack of the stompbox where the guitar signal never even touches the input of the effect.![3PDT Switch|256](images/3PDT.jpg)
-The Tube Screamer schematic can be drastically simplified using the 3PDT switch alternative. In terms of mass production, true bypass switches themselves are expensive and labor-intensive, as the wiring has to be done by hand It is not "cost-efficient" to do this in an assembly line. This is why Ibanez avoids the true bypass for the benefit of the complex toggle bypass.![Tube Screamer True Bypass Schematic](images/tube-screamer-true-bypass-schematic.png)
+The solution is mechanically arranged using a _Triple Pole Double Throw_ 3PDT switch to bypass the signal and light a power-on LED at the same time. The switch toggles the guitar signal to flow either into the effect circuitry or straight from the input jack to the output jack of the stompbox where the guitar signal never even touches the input of the effect.
+
+<img src="images/3PDT.jpg" alt="3PDT Switch" style="width:40%;">
+
+The Tube Screamer schematic can be drastically simplified using the 3PDT switch alternative. In terms of mass production, true bypass switches themselves are expensive and labor-intensive, as the wiring has to be done by hand It is not "cost-efficient" to do this in an assembly line. This is why Ibanez avoids the true bypass for the benefit of the complex toggle bypass.
+![Tube Screamer True Bypass Schematic](images/tube-screamer-true-bypass-schematic.png)
 
 **Tube Screamer True Bypass Part List / Bill of Materials:**
 
@@ -203,11 +207,11 @@ The Clipping Amplifier is the core of the circuit, it is formed by a variable no
 
 The emitter follower output feeds the Clipping Amplifier Stage through a 1uF non-polarized electrolytic coupling cap C2, large enough value to not interfere with any guitar frequency. The (+) input is biased to the 4V5 voltage source with a single moderate value R5 resistor (10K).
 
-#### **1.4.1 Non-Inverting Opamp.**  {#non-inverting}
+#### **1.4.1 Non-Inverting Op-amp.**  {#non-inverting}
 
-The gain of a non-inverting opamp stage is defined by the formula:
+The gain of a non-inverting op-amp stage is defined by the formula:
+<img src="images/op-amp_non-inverting-amp.png" alt="Op Amp Non Inverting Amplifier" style="width:50%;">
 
-![Op Amp Non Inverting Amplifier|299](images/op-amp_non-inverting-amp.png)
 $$G_v=1+\frac{Z_2}{Z_1}\tag*{$^{[1]}$}$$
 
  Where:
@@ -316,9 +320,7 @@ Note that the _All Bass_ (red) tone setting actually just levels off the -20dB
 **The 20K Tone Control G Taper Potentiometer:**
 
 The tone control potentiometer in the Tube Screamer is labeled as a "G Taper", meaning that its curve looks like this:
-
-![g taper potentiometer|290](images/g-potentiometer.png)
-
+<img src="images/g-potentiometer.png" alt="g taper potentiometer" style="width:50%;">
 This G tapered potentiometer (also called "W" or "S" tapers) gives to the user more control in the middle of the sweep, so the graphs shown above on the Active Tone Circuit show all the span of the potentiometer and the _extreme behavior,_ but the real usage of this control is focused in the middle area allowing greater control than a linear potentiometer.
 
 #### **1.5.3 Passive Volume Control.** {#volume}
@@ -391,17 +393,17 @@ Some people also like to replace components for vintage technology ones, like ol
 
 ## **5. Resources** {#resources}
 
-[True Bypass ](http://www.muzique.com/lab/truebypass.htm)by AMZ Guitar.
-[The Technology of the Tube Screamer](http://www.geofex.com/article_folders/tstech/tsxtech.htm) by R.G Keen.
-[The Tube Screamer Secret](/PDF/tube-screamers-secret.pdf) by BogacTopaktas. 
-[The Tube Screamer Genealogy](http://stinkfoot.se/archives/713) by StinkFoot. 
-[Tube Screamer Tone Circuit Study](http://www.muzique.com/lab/tstone.htm) by AMZ Guitar.
-[Tube Screamer Tone Control Discussion](http://www.diystompboxes.com/smfforum/index.php?topic=75576) in DIYStompBoxes. 
-[Tube Screamer](http://www.analogman.com/ts9.htm) by AnalogMan. 
-[Tube Screamer Article](http://www.singlecoil.com/docs/tubescreamer.pdf) in Single Coil. 
-[Teemuk Kyttala Solid State Guitar Amplifiers](http://www.thatraymond.com/downloads/solidstate_guitar_amplifiers_teemu_kyttala_v1.0.pdf), the Holy Scripture.
-[OpAmp Filter Examples](http://www.physics.unlv.edu/~bill/PHYS483/op_amp_filt.pdf) by University Las Vegas Nevada.
-[The Technology of Ibanez  JFET Switching ](http://www.geofex.com/Article_Folders/bosstech.pdf)by AMZ 
+- [True Bypass ](http://www.muzique.com/lab/truebypass.htm)by AMZ Guitar.
+- [The Technology of the Tube Screamer](http://www.geofex.com/article_folders/tstech/tsxtech.htm) by R.G Keen.
+- [The Tube Screamer Secret](/PDF/tube-screamers-secret.pdf) by BogacTopaktas. 
+- [The Tube Screamer Genealogy](http://stinkfoot.se/archives/713) by StinkFoot. 
+- [Tube Screamer Tone Circuit Study](http://www.muzique.com/lab/tstone.htm) by AMZ Guitar.
+- [Tube Screamer Tone Control Discussion](http://www.diystompboxes.com/smfforum/index.php?topic=75576) in DIYStompBoxes. 
+- [Tube Screamer](http://www.analogman.com/ts9.htm) by AnalogMan. 
+- [Tube Screamer Article](http://www.singlecoil.com/docs/tubescreamer.pdf) in Single Coil. 
+- [Teemuk Kyttala Solid State Guitar Amplifiers](http://www.thatraymond.com/downloads/solidstate_guitar_amplifiers_teemu_kyttala_v1.0.pdf), the Holy Scripture.
+- [OpAmp Filter Examples](http://www.physics.unlv.edu/~bill/PHYS483/op_amp_filt.pdf) by University Las Vegas Nevada.
+- [The Technology of Ibanez  JFET Switching ](http://www.geofex.com/Article_Folders/bosstech.pdf)by AMZ 
 
 Our sincere appreciation to Romeo G. Cesar, Vibert Thio, JM Ojeda, B. Parker, A. Rödin and Charles Day for helping me with the article.
 
