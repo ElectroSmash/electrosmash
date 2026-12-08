@@ -28,7 +28,7 @@
 [[main]]
   name = "Back Talk Reverse Delay Analysis"
   parent = "Guitar Pedals"
-  pageRef = "posts/back-talk-analysisi"
+  pageRef = "posts/back-talk-analysis"
   weight = 20
 
 #[[main]]
