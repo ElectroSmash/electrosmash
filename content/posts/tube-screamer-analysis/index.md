@@ -11,7 +11,6 @@ categories:
 author: ElectroSmash
 ---
 {{< katex >}}
-# Tube Screamer Analysis
 
 The Tube Screamer TS808 by Ibanez is the most famous overdrive guitar pedal. It is suitable for blues and all range of rock music, adding a classic standard tone characterized by the tubelike distortion, good sustain, and smooth overdrive. The frequency response is tailored to emphasize the mid frequencies, creating a hump that helps to keep the guitar sound over the general mix of the band.
 

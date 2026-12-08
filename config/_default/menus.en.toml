@@ -24,6 +24,12 @@
   parent = "Guitar Pedals"
   pageRef = "posts/tube-screamer-analysis"
   weight = 20
+  
+[[main]]
+  name = "Back Talk Reverse Delay Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/back-talk-analysis"
+  weight = 20
 
 #[[main]]
 #  name = "example sub-menu 2"
