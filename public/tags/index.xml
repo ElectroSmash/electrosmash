@@ -2,99 +2,99 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on ElectroSmash</title>
-    <link>http://localhost:1313/tags/</link>
+    <link>https://www.electrosmash.com/tags/</link>
     <description>Recent content in Tags on ElectroSmash</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 ElectroSmash</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.electrosmash.com/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Analysis</title>
-      <link>http://localhost:1313/tags/analysis/</link>
+      <link>https://www.electrosmash.com/tags/analysis/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/analysis/</guid>
+      <guid>https://www.electrosmash.com/tags/analysis/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Audio</title>
-      <link>http://localhost:1313/tags/audio/</link>
+      <link>https://www.electrosmash.com/tags/audio/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/audio/</guid>
+      <guid>https://www.electrosmash.com/tags/audio/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Big</title>
-      <link>http://localhost:1313/tags/big/</link>
+      <link>https://www.electrosmash.com/tags/big/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/big/</guid>
+      <guid>https://www.electrosmash.com/tags/big/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Boss</title>
-      <link>http://localhost:1313/tags/boss/</link>
+      <link>https://www.electrosmash.com/tags/boss/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/boss/</guid>
+      <guid>https://www.electrosmash.com/tags/boss/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Ce2</title>
-      <link>http://localhost:1313/tags/ce2/</link>
+      <link>https://www.electrosmash.com/tags/ce2/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/ce2/</guid>
+      <guid>https://www.electrosmash.com/tags/ce2/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Electronics</title>
-      <link>http://localhost:1313/tags/electronics/</link>
+      <link>https://www.electrosmash.com/tags/electronics/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/electronics/</guid>
+      <guid>https://www.electrosmash.com/tags/electronics/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Muff</title>
-      <link>http://localhost:1313/tags/muff/</link>
+      <link>https://www.electrosmash.com/tags/muff/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/muff/</guid>
+      <guid>https://www.electrosmash.com/tags/muff/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Pi</title>
-      <link>http://localhost:1313/tags/pi/</link>
+      <link>https://www.electrosmash.com/tags/pi/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/pi/</guid>
+      <guid>https://www.electrosmash.com/tags/pi/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Study</title>
-      <link>http://localhost:1313/tags/study/</link>
+      <link>https://www.electrosmash.com/tags/study/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/tags/study/</guid>
+      <guid>https://www.electrosmash.com/tags/study/</guid>
       <description></description>
       
     </item>
