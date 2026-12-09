@@ -30,6 +30,18 @@
   parent = "Guitar Pedals"
   pageRef = "posts/back-talk-analysis"
   weight = 20
+  
+[[main]]
+  name = "Big Muff Pi Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/big-muff-pi-analysis"
+  weight = 20
+  
+[[main]]
+  name = "Boss CE2 Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/boss-ce2-analysis"
+  weight = 20
 
 #[[main]]
 #  name = "example sub-menu 2"

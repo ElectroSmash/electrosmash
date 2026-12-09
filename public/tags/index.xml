@@ -7,7 +7,97 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 ElectroSmash</copyright>
-    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Analysis</title>
+      <link>http://localhost:1313/tags/analysis/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/analysis/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Audio</title>
+      <link>http://localhost:1313/tags/audio/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/audio/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Big</title>
+      <link>http://localhost:1313/tags/big/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/big/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Boss</title>
+      <link>http://localhost:1313/tags/boss/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/boss/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Ce2</title>
+      <link>http://localhost:1313/tags/ce2/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/ce2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Electronics</title>
+      <link>http://localhost:1313/tags/electronics/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/electronics/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Muff</title>
+      <link>http://localhost:1313/tags/muff/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/muff/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Pi</title>
+      <link>http://localhost:1313/tags/pi/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/pi/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Study</title>
+      <link>http://localhost:1313/tags/study/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/study/</guid>
+      <description></description>
+      
+    </item>
     
   </channel>
 </rss>
