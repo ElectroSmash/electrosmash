@@ -46,8 +46,10 @@
 [[main]]
   name = "Boss DS1 Distortion Analysis"
   parent = "Guitar Pedals"
-  pageRef = "posts/boss-ds1-distotion-analysis"
+  pageRef = "posts/boss-ds1-distortion-anaysis"
   weight = 20
+  
+  
 
 #[[main]]
 #  name = "example sub-menu 2"
