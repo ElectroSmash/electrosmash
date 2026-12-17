@@ -49,6 +49,12 @@
   pageRef = "posts/boss-ds1-distortion-anaysis"
   weight = 20
   
+[[main]]
+  name = "Dallas Rangemaster Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/dallas-rangemaster-analysis"
+  weight = 20
+  
   
 
 #[[main]]

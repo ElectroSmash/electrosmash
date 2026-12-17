@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 ElectroSmash</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Dallas Rangemaster Treble Booster Analysis</title>
+      <link>http://localhost:1313/posts/dallas-rangemaster-analysis/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/dallas-rangemaster-analysis/</guid>
+      <description>Electronic analysis of the Dallas Rangemaster Treble Booster guitar pedal</description>
+      
+    </item>
     
     <item>
       <title>Boss DS-1 Distortion Analysis</title>
