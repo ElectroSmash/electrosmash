@@ -54,7 +54,12 @@
   parent = "Guitar Pedals"
   pageRef = "posts/dallas-rangemaster-analysis"
   weight = 20
-  
+
+[[main]]
+  name = "Crybaby GCB-95 Analysiss"
+  parent = "Guitar Pedals"
+  pageRef = "posts/crybaby-gcb-95-analysis"
+  weight = 20
   
 
 #[[main]]

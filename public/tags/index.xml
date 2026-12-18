@@ -209,5 +209,35 @@
       
     </item>
     
+    <item>
+      <title>Crybaby</title>
+      <link>http://localhost:1313/tags/crybaby/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/crybaby/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Dunlop</title>
+      <link>http://localhost:1313/tags/dunlop/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/dunlop/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>GCB95</title>
+      <link>http://localhost:1313/tags/gcb95/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/gcb95/</guid>
+      <description></description>
+      
+    </item>
+    
   </channel>
 </rss>
