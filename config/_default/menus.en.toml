@@ -66,6 +66,12 @@
   parent = "Guitar Pedals"
   pageRef = "posts/EMG81-pickup-analysis"
   weight = 20
+ 
+[[main]]
+  name = "Fuzz Face Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/fuzz-face-analysis"
+  weight = 20 
   
 
 #[[main]]
