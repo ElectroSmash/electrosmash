@@ -73,6 +73,12 @@
   pageRef = "posts/fuzz-face-analysis"
   weight = 20 
   
+[[main]]
+  name = "Klon Centaur Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/klon-centaur-analysis"
+  weight = 20   
+  
 
 #[[main]]
 #  name = "example sub-menu 2"

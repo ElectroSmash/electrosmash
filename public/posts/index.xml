@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 ElectroSmash</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Klon Centaur Analysis</title>
+      <link>http://localhost:1313/posts/klon-centaur-analysis/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/klon-centaur-analysis/</guid>
+      <description>Electronic analysis of the Klon Centaur overdrive guitar pedal</description>
+      
+    </item>
     
     <item>
       <title>EMG81 Pickup Analysis</title>
