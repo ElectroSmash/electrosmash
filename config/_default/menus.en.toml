@@ -46,7 +46,7 @@
 [[main]]
   name = "Boss DS-1 Distortion Analysis"
   parent = "Guitar Pedals"
-  pageRef = "posts/boss-ds1-distortion-anaysis"
+  pageRef = "posts/boss-ds1-distortion-analysis"
   weight = 20
   
 [[main]]
@@ -78,6 +78,14 @@
   parent = "Guitar Pedals"
   pageRef = "posts/klon-centaur-analysis"
   weight = 20   
+  
+[[main]]
+  name = "Marshall Guvnor Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/marshall-guvnor-analysis"
+  weight = 20     
+  
+  
   
 
 #[[main]]

@@ -7,14 +7,114 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 ElectroSmash</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Analysis</title>
       <link>http://localhost:1313/tags/analysis/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/tags/analysis/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Circuit</title>
+      <link>http://localhost:1313/tags/circuit/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/circuit/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Distortion</title>
+      <link>http://localhost:1313/tags/distortion/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/distortion/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Electrosmash</title>
+      <link>http://localhost:1313/tags/electrosmash/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/electrosmash/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Guitar</title>
+      <link>http://localhost:1313/tags/guitar/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/guitar/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Guvnor</title>
+      <link>http://localhost:1313/tags/guvnor/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/guvnor/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Marshall</title>
+      <link>http://localhost:1313/tags/marshall/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/marshall/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Overdrive</title>
+      <link>http://localhost:1313/tags/overdrive/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/overdrive/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Pedal</title>
+      <link>http://localhost:1313/tags/pedal/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/pedal/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Schematic</title>
+      <link>http://localhost:1313/tags/schematic/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/schematic/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Study</title>
+      <link>http://localhost:1313/tags/study/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/study/</guid>
       <description></description>
       
     </item>
@@ -30,81 +130,11 @@
     </item>
     
     <item>
-      <title>Circuit</title>
-      <link>http://localhost:1313/tags/circuit/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/circuit/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Electrosmash</title>
-      <link>http://localhost:1313/tags/electrosmash/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/electrosmash/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Guitar</title>
-      <link>http://localhost:1313/tags/guitar/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/guitar/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Klon</title>
       <link>http://localhost:1313/tags/klon/</link>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/tags/klon/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Overdrive</title>
-      <link>http://localhost:1313/tags/overdrive/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/overdrive/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Pedal</title>
-      <link>http://localhost:1313/tags/pedal/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/pedal/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Schematic</title>
-      <link>http://localhost:1313/tags/schematic/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/schematic/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Study</title>
-      <link>http://localhost:1313/tags/study/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/study/</guid>
       <description></description>
       
     </item>
@@ -165,16 +195,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/tags/dallas/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Distortion</title>
-      <link>http://localhost:1313/tags/distortion/</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/tags/distortion/</guid>
       <description></description>
       
     </item>
