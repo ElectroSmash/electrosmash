@@ -83,7 +83,15 @@
   name = "Marshall Guvnor Analysis"
   parent = "Guitar Pedals"
   pageRef = "posts/marshall-guvnor-analysis"
-  weight = 20     
+  weight = 20   
+
+[[main]]
+  name = "MXR Distortion + Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/mxr-distortion-plus-analysis"
+  weight = 20       
+  
+  
   
   
   

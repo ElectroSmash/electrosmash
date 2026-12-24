@@ -13,9 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/marshall-guvnor-analysis/index.md",
+                "file": "content/posts/mxr-distotion-plus-analysis/index.md",
                 "mode": "source",
-                "source": true
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "index"
@@ -190,6 +193,7 @@
   },
   "active": "943bbb67cc726970",
   "lastOpenFiles": [
+    "content/posts/marshall-guvnor-analysis/index.md",
     "public/tags/marshall/index.xml",
     "public/tags/guvnor/index.xml",
     "public/tags/guvnor/page/1/index.html",
@@ -200,7 +204,6 @@
     "public/tags/marshall/page/1/index.html",
     "public/tags/marshall/page/1",
     "public/tags/marshall/page",
-    "public/tags/marshall/index.html",
     "public/posts/marshall-guvnor-analysis/images/marshall-guvnor-vol-control.png",
     "public/posts/marshall-guvnor-analysis/images/marshall-guvnor-tonestack.png",
     "public/posts/marshall-guvnor-analysis/images/marshall-guvnor-schematic-parts.png",
