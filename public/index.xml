@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 ElectroSmash</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>MXR Distortion &#43; Analysis</title>
+      <link>http://localhost:1313/posts/mxr-distortion-plus-analysis/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/mxr-distortion-plus-analysis/</guid>
+      <description>Electronic analysis of the MXR Distortion + guitar pedal</description>
+      
+    </item>
     
     <item>
       <title>Marshall The Guvnor Analysis</title>
@@ -60,11 +70,21 @@
     </item>
     
     <item>
+      <title>MXR Dyna Comp Analysis</title>
+      <link>http://localhost:1313/posts/mxr-dyna-comp-analysis/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/mxr-dyna-comp-analysis/</guid>
+      <description>Electronic analysis of the MXR Dyna Comp guitar pedal</description>
+      
+    </item>
+    
+    <item>
       <title>Boss DS-1 Distortion Analysis</title>
-      <link>http://localhost:1313/posts/boss-ds1-distortion-anaysis/</link>
+      <link>http://localhost:1313/posts/boss-ds1-distortion-analysis/</link>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/posts/boss-ds1-distortion-anaysis/</guid>
+      <guid>http://localhost:1313/posts/boss-ds1-distortion-analysis/</guid>
       <description>Electronic analysis of the Boss DS-1 Distortion guitar pedal</description>
       
     </item>

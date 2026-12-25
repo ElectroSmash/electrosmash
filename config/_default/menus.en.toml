@@ -91,6 +91,12 @@
   pageRef = "posts/mxr-distortion-plus-analysis"
   weight = 20       
   
+[[main]]
+  name = "MXR Dyna Comp Analysis"
+  parent = "Guitar Pedals"
+  pageRef = "posts/mxr-dyna-comp-analysis"
+  weight = 20      
+  
   
   
   
